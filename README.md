@@ -1,6 +1,6 @@
 # Krishna Achyuth (Kach)
 
-Backend & full-stack developer building network/hardware test tooling — protocol integrations, real-time monitoring, and cross-platform desktop packaging.
+Professional software engineer building distributed systems, microservices, and full-stack applications — from backend platforms and protocol integrations to real-time monitoring and cross-platform desktop tooling.
 
 <!-- Add your links, e.g.:
 [LinkedIn](https://linkedin.com/in/your-handle) · [Site](https://yoursite.com)
@@ -92,4 +92,5 @@ Single asyncio event loop with one persistent TCP socket, queue, and lock per in
 
 ## Contact
 
-- Email: imdevkach@gmail.com
+- Email: kachyuth06@gmail.com
+- Collab: Imdevkach@gmail.com
